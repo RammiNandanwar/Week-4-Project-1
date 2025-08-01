@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Planner</title>
+  <link rel="stylesheet" href="personal_daily_planner.css" />
+  <script defer src="personal_daily_planner.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div class="container" id="planner-container">
+    <div class="top-bar">
+      <div>
+       <button onclick="window.print()">Print</button>
+       <button onclick="exportPDF()">Export to PDF</button>
+      </div>
+    </div>
+
+    <div class="date">
+     <label>Date: <input type="date" id="planner-date" /></label>
+    </div>
+
+    <div class="days">
+     <label><input type="checkbox"> M</label>
+     <label><input type="checkbox"> T</label>
+     <label><input type="checkbox"> W</label>
+     <label><input type="checkbox"> T</label>
+     <label><input type="checkbox"> F</label>
+     <label><input type="checkbox"> S</label>
+     <label><input type="checkbox"> S</label>
+    </div>
+
+    <h1>My Daily Planner</h1>
+
+    <div id="planner-grid" class="planner-grid">
+      <div class="time-block"><span>7 AM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>3 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>10 AM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>5 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>12 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>7 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>1 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+      <div class="time-block"><span>10 PM</span><input type="checkbox"><input type="text"><button>Edit</button></div>
+    </div>
+
+    <div class="footer-buttons">
+      <button onclick="saveTasks()">Save</button>
+      <button onclick="addTask()">Add Task</button>
+    </div>
+  </div>
+</body>
+</html>
